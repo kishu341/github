@@ -1,4 +1,4 @@
-const Blog = require('../models/blogs'); // Import the model; path updated to go up one level [7, 14]
+const Blog = require('../docs/models/blog'); // Import the model; path updated to go up one level [7, 14]
 
 // Get all blogs and inject into index view
 const blog_index = (req, res) => {
